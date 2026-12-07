@@ -238,28 +238,3 @@ footer a {
   /* Each meadow's edge leans into the next, so the three read as one. */
   margin: 0 -1.6%;
 }
-
-/* On a wide screen a taller spray rises from each lower corner, in the margin beside the words. */
-.spray {
-  display: none;
-}
-
-@media (min-width: 1180px) {
-  .spray {
-    display: block;
-    position: fixed;
-    bottom: 0;
-    z-index: -1;
-    width: min(360px, calc((100vw - 40em) / 2 - 32px));
-    height: auto;
-    pointer-events: none;
-  }
-
-  .spray-left {
-    left: 0;
-  }
-
-  .spray-right {
-    right: 0;
-  }
-}
