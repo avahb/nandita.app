@@ -1,0 +1,190 @@
+/* nandita.app — Nandita's paper and ink (crates/memories-app/assets/stylesheet/tokens.css, paper-and-ink). */
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("/fonts/EBGaramond-Roman.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "EB Garamond";
+  src: url("/fonts/EBGaramond-Italic.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/CormorantGaramond-Roman.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Cormorant Garamond";
+  src: url("/fonts/CormorantGaramond-Italic.woff2") format("woff2");
+  font-weight: 300 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --paper: #f0e7d2;
+  --paper-raised: #faf3e2;
+  --ink: #263b39;
+  --ink-faint: #6a6254;
+  --rule: #b9a98b;
+  --accent: #97492d;
+  --teal: #2e5456;
+  --text: "EB Garamond", "Iowan Old Style", Palatino, Georgia, serif;
+  --display: "Cormorant Garamond", "EB Garamond", Palatino, Georgia, serif;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--text);
+  font-size: 19px;
+  line-height: 1.6;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 38em;
+  margin: 0 auto;
+  padding: 3.5rem 1.4rem 3rem;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+h1,
+h2 {
+  font-family: var(--display);
+  font-weight: 500;
+  color: var(--teal);
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0 0 0.3em;
+  font-size: 3rem;
+  font-style: italic;
+}
+
+h2 {
+  margin: 2em 0 0.4em;
+  font-size: 1.6rem;
+  font-style: italic;
+}
+
+p,
+ul {
+  margin: 0 0 1em;
+}
+
+.lead {
+  font-size: 1.25rem;
+  color: var(--ink);
+}
+
+.quiet {
+  color: var(--ink-faint);
+}
+
+/* The home page: the moth above the name. */
+.emblem {
+  display: block;
+  width: 168px;
+  height: 168px;
+  margin: 0 0 1.6rem;
+  border-radius: 38px;
+  box-shadow: 0 14px 34px -18px rgba(38, 59, 57, 0.55);
+}
+
+.store {
+  display: inline-block;
+  margin: 0.6em 0 1.4em;
+  padding: 0.5em 1.2em;
+  border: 1px solid var(--teal);
+  border-radius: 999px;
+  color: var(--teal);
+  font-style: italic;
+  text-decoration: none;
+}
+
+/* The privacy policy: the app's own text, its sections set as small capitals. */
+.policy h2 {
+  margin-top: 2.2em;
+  font-family: var(--text);
+  font-style: normal;
+  font-weight: 500;
+  font-size: 0.85rem;
+  font-variant-caps: all-small-caps;
+  letter-spacing: 0.14em;
+  color: var(--accent);
+}
+
+.effective {
+  font-style: italic;
+  color: var(--ink-faint);
+}
+
+nav,
+footer {
+  width: 100%;
+  max-width: 38em;
+  margin: 0 auto;
+  padding: 1.2rem 1.4rem;
+}
+
+nav {
+  display: flex;
+  gap: 1.4em;
+  align-items: baseline;
+  border-bottom: 1px solid var(--rule);
+}
+
+nav .name {
+  margin-right: auto;
+  font-family: var(--display);
+  font-size: 1.5rem;
+  font-style: italic;
+  color: var(--teal);
+  text-decoration: none;
+}
+
+footer {
+  border-top: 1px solid var(--rule);
+  font-size: 0.85rem;
+  color: var(--ink-faint);
+}
+
+footer a {
+  color: var(--ink-faint);
+}
