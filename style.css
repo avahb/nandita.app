@@ -138,6 +138,34 @@ ul {
   text-decoration: none;
 }
 
+/* The home page's features: each a small gilt star and a lead-in in the teal of the headings. */
+.features {
+  list-style: none;
+  margin: 0 0 1.4em;
+  padding: 0;
+}
+
+.features li {
+  position: relative;
+  margin: 0 0 0.8em;
+  padding-left: 1.4em;
+}
+
+.features li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  top: 0.1em;
+  font-size: 0.75em;
+  color: var(--accent);
+}
+
+.features strong {
+  font-weight: 500;
+  font-style: italic;
+  color: var(--teal);
+}
+
 /* The privacy policy: the app's own text, its sections set as small capitals. */
 .policy h2 {
   margin-top: 2.2em;
