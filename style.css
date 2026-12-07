@@ -117,12 +117,12 @@ ul {
   color: var(--ink-faint);
 }
 
-/* The home page: the moth, then the words. */
+/* The home page: the moth, centred, then the words. */
 .emblem {
   display: block;
   width: 168px;
   height: 168px;
-  margin: 0 0 2rem;
+  margin: 0 auto 2rem;
   border-radius: 38px;
   box-shadow: 0 14px 34px -18px rgba(38, 59, 57, 0.55);
 }
