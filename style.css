@@ -117,12 +117,12 @@ ul {
   color: var(--ink-faint);
 }
 
-/* The home page: the moth above the name. */
+/* The home page: the moth, then the words. */
 .emblem {
   display: block;
   width: 168px;
   height: 168px;
-  margin: 0 0 1.6rem;
+  margin: 0 0 2rem;
   border-radius: 38px;
   box-shadow: 0 14px 34px -18px rgba(38, 59, 57, 0.55);
 }
@@ -201,7 +201,8 @@ nav {
 nav .name {
   margin-right: auto;
   font-family: var(--display);
-  font-size: 1.5rem;
+  font-size: 2.6rem;
+  line-height: 1;
   font-style: italic;
   color: var(--teal);
   text-decoration: none;
@@ -215,4 +216,50 @@ footer {
 
 footer a {
   color: var(--ink-faint);
+}
+
+/* Wildflowers: a meadow along the foot of every page, its stems rising from the footer's rule. */
+.meadow {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  width: 100%;
+  max-width: 38em;
+  height: clamp(140px, 36vw, 210px);
+  margin: 1rem auto 0;
+  padding: 0 1.4rem;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.meadow img {
+  height: 100%;
+  width: auto;
+  /* Each meadow's edge leans into the next, so the three read as one. */
+  margin: 0 -1.6%;
+}
+
+/* On a wide screen a taller spray rises from each lower corner, in the margin beside the words. */
+.spray {
+  display: none;
+}
+
+@media (min-width: 1180px) {
+  .spray {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    z-index: -1;
+    width: min(360px, calc((100vw - 40em) / 2 - 32px));
+    height: auto;
+    pointer-events: none;
+  }
+
+  .spray-left {
+    left: 0;
+  }
+
+  .spray-right {
+    right: 0;
+  }
 }
