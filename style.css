@@ -166,15 +166,13 @@ ul {
   color: var(--teal);
 }
 
-/* The privacy policy: the app's own text, its sections set as small capitals. */
+/* Keep the sentence case supplied by the privacy page generator. */
 .policy h2 {
   margin-top: 2.2em;
   font-family: var(--text);
   font-style: normal;
   font-weight: 500;
   font-size: 0.85rem;
-  font-variant-caps: all-small-caps;
-  letter-spacing: 0.14em;
   color: var(--accent);
 }
 
