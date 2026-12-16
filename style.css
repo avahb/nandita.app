@@ -138,6 +138,12 @@ ul {
   text-decoration: none;
 }
 
+.store:hover,
+.store:focus-visible {
+  background: var(--teal);
+  color: var(--paper-raised);
+}
+
 /* The home page's features: each a small gilt star and a lead-in in the teal of the headings. */
 .features {
   list-style: none;
@@ -204,6 +210,20 @@ nav .name {
   font-style: italic;
   color: var(--teal);
   text-decoration: none;
+}
+
+@media (max-width: 23em) {
+  nav {
+    gap: 0.8em;
+  }
+
+  nav .name {
+    font-size: 2rem;
+  }
+
+  .store {
+    padding-inline: 0.85em;
+  }
 }
 
 footer {
